@@ -1,0 +1,6 @@
+@PatternsApp.Api_HostAddress = http://localhost:5197
+
+GET {{PatternsApp.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

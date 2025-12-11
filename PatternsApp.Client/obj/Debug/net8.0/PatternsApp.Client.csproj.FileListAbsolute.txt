@@ -1,0 +1,14 @@
+/Users/kirylnavitski/PatternsApp/PatternsApp.Client/bin/Debug/net8.0/PatternsApp.Client
+/Users/kirylnavitski/PatternsApp/PatternsApp.Client/bin/Debug/net8.0/PatternsApp.Client.deps.json
+/Users/kirylnavitski/PatternsApp/PatternsApp.Client/bin/Debug/net8.0/PatternsApp.Client.runtimeconfig.json
+/Users/kirylnavitski/PatternsApp/PatternsApp.Client/bin/Debug/net8.0/PatternsApp.Client.dll
+/Users/kirylnavitski/PatternsApp/PatternsApp.Client/bin/Debug/net8.0/PatternsApp.Client.pdb
+/Users/kirylnavitski/PatternsApp/PatternsApp.Client/obj/Debug/net8.0/PatternsApp.Client.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kirylnavitski/PatternsApp/PatternsApp.Client/obj/Debug/net8.0/PatternsApp.Client.AssemblyInfoInputs.cache
+/Users/kirylnavitski/PatternsApp/PatternsApp.Client/obj/Debug/net8.0/PatternsApp.Client.AssemblyInfo.cs
+/Users/kirylnavitski/PatternsApp/PatternsApp.Client/obj/Debug/net8.0/PatternsApp.Client.csproj.CoreCompileInputs.cache
+/Users/kirylnavitski/PatternsApp/PatternsApp.Client/obj/Debug/net8.0/PatternsApp.Client.dll
+/Users/kirylnavitski/PatternsApp/PatternsApp.Client/obj/Debug/net8.0/refint/PatternsApp.Client.dll
+/Users/kirylnavitski/PatternsApp/PatternsApp.Client/obj/Debug/net8.0/PatternsApp.Client.pdb
+/Users/kirylnavitski/PatternsApp/PatternsApp.Client/obj/Debug/net8.0/PatternsApp.Client.genruntimeconfig.cache
+/Users/kirylnavitski/PatternsApp/PatternsApp.Client/obj/Debug/net8.0/ref/PatternsApp.Client.dll
